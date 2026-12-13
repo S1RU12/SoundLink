@@ -27,3 +27,6 @@ A lightweight soundboard and real-time microphone mixer for Windows.
 ## Notice
 The installer is self-signed.
 Please respect the voice chat rules of each server.
+
+## Source code · 소스 코드
+[0.4.1 Beta: source, build instructions and verification](source-0.4.1/SOURCE.md) · [Mixer](source-0.4.1/src/SoundLink.cs) · [Installer](source-0.4.1/src/Setup.in) · [Launcher](source-0.4.1/src/boot.c)
