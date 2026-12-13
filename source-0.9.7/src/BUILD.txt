@@ -1,0 +1,8 @@
+SoundLink 0.9.7 Beta - Windows x64 / .NET Framework 4.8
+Unsigned build: from this directory, in a Developer Command Prompt with .NET Framework references, run:
+csc /target:winexe /platform:x64 /codepage:65001 /optimize+ /r:../NAudio.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll SoundLink.cs
+csc /target:winexe /platform:x64 /codepage:65001 /optimize+ /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:Microsoft.CSharp.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /out:SoundLink-0.9.7-Setup.exe Setup.cs
+Copy ../NAudio.dll and ../NAudio-license.txt next to the built executables before running.
+Dependency: NAudio 1.10.0 lib/net35, Mark Heath & Contributors (2020), Ms-PL.
+https://www.nuget.org/packages/NAudio/1.10.0
+Release compiled with Roslyn 4.8, .NET Framework 4.8 reference assemblies. Signing keys are not included.
